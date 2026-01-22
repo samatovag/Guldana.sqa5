@@ -1,0 +1,21 @@
+2026-01-22 18:28:26 INFO  SauceDemoTests - ===== TEST START =====
+2026-01-22 18:28:30 INFO  SauceDemoTests - Opened SauceDemo website
+2026-01-22 18:28:30 INFO  SauceDemoTests - Typing username and password
+2026-01-22 18:28:30 INFO  SauceDemoTests - Clicked login button
+2026-01-22 18:28:31 INFO  SauceDemoTests - TEST PASSED: testAddToCartAndCheckout
+2026-01-22 18:28:31 INFO  SauceDemoTests - Browser closed
+2026-01-22 18:28:31 INFO  SauceDemoTests - ===== TEST END =====
+2026-01-22 18:28:31 INFO  SauceDemoTests - ===== TEST START =====
+2026-01-22 18:28:34 INFO  SauceDemoTests - Opened SauceDemo website
+2026-01-22 18:28:34 INFO  SauceDemoTests - Typing username and password
+2026-01-22 18:28:34 INFO  SauceDemoTests - Clicked login button
+2026-01-22 18:28:34 INFO  SauceDemoTests - TEST PASSED: testInvalidLogin
+2026-01-22 18:28:34 INFO  SauceDemoTests - Browser closed
+2026-01-22 18:28:34 INFO  SauceDemoTests - ===== TEST END =====
+2026-01-22 18:28:34 INFO  SauceDemoTests - ===== TEST START =====
+2026-01-22 18:28:36 INFO  SauceDemoTests - Opened SauceDemo website
+2026-01-22 18:28:36 INFO  SauceDemoTests - Typing username and password
+2026-01-22 18:28:36 INFO  SauceDemoTests - Clicked login button
+2026-01-22 18:28:36 INFO  SauceDemoTests - TEST PASSED: testSuccessfulLogin
+2026-01-22 18:28:36 INFO  SauceDemoTests - Browser closed
+2026-01-22 18:28:36 INFO  SauceDemoTests - ===== TEST END =====
