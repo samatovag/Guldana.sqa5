@@ -80,7 +80,6 @@ public class SauceDemoTests {
         extent.flush();
     }
 
-    // ---------- Helper Methods ----------
     private void login(String username, String password) {
         log.info("Typing username and password");
 
@@ -105,7 +104,6 @@ public class SauceDemoTests {
         return destination.toString();
     }
 
-    // ---------- TEST CASE 1: Successful Login ----------
     @Test
     public void testSuccessfulLogin() {
         test = extent.createTest("TC1 - Successful Login");
@@ -120,7 +118,6 @@ public class SauceDemoTests {
         test.pass("Actual: Inventory page opened successfully");
     }
 
-    // ---------- TEST CASE 2: Negative Login ----------
     @Test
     public void testInvalidLogin() {
         test = extent.createTest("TC2 - Invalid Login");
@@ -135,7 +132,6 @@ public class SauceDemoTests {
         test.pass("Actual: Error message displayed successfully");
     }
 
-    // ---------- TEST CASE 3: Add to Cart + Checkout ----------
     @Test
     public void testAddToCartAndCheckout() {
         test = extent.createTest("TC3 - Add to Cart and Checkout");
